@@ -1,8 +1,7 @@
-QNo:1 Write advantages and disadvantages of centralized database system?
+#  QNo:1 Write advantages and disadvantages of centralized database system?
 
 
-
-Advantages :- 
+# Advantages :- 
   
 1  Better data preservation than other type of database due to aften-included fault tolerant setup.
 
@@ -14,7 +13,7 @@ Advantages :-
 
 5  integration is easy'
 
-Disadvantages :- 
+# Disadvantages :- 
 
 1  Centralize data base are highly dependent on network conectivity.
 
@@ -24,7 +23,7 @@ Disadvantages :-
 
 QNO:2  Write Advantages and disadvantages of distributed database?
 
-Advantages :- 
+# Advantages :- 
 
 1  In distributed database data can be stored in different system like PC.
 
@@ -34,7 +33,7 @@ Advantages :-
 
 4  Improve share ability and local autonomy.
 
-Disadvantages :- 
+# Disadvantages :- 
 
 1  Complexity
 
