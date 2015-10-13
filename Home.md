@@ -21,7 +21,7 @@
 
 3  If a set of data is unexpectedly lost it is very hard to retrieve it back.
 
-QNO:2  Write Advantages and disadvantages of distributed database?
+# QNO:2  Write Advantages and disadvantages of distributed database?
 
 # Advantages :- 
 
